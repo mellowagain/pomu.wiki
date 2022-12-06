@@ -1,4 +1,4 @@
-`pomu.app` has the ability to regularly fetch upcoming live streams for specific vtubers organizations using the Holodex API. If a upcoming livestream has a reservation up, `pomu.app` will then automatically add it to the submission queue. Fetching and enqueuing happens every hour at most, with waiting rooms at max 24 hours in the future being automatically enqueued.
+pomu has the ability to regularly fetch upcoming live streams for specific vtubers organizations using the Holodex API. If a upcoming livestream has a reservation up, pomu will then automatically add it to the submission queue. Fetching and enqueuing happens every hour at most, with waiting rooms at max 24 hours in the future being automatically enqueued.
 
 # Settings on `pomu.app`
 
